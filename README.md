@@ -1,6 +1,3 @@
-# Session-03
-Session 3 files  Creativa Front-End course
-
 # Session 03 – HTML Fundamentals
 
 ## 📌 About the Project
