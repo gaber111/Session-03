@@ -1,5 +1,7 @@
 # Session 03 – HTML Fundamentals
 
+🔗 **Live demo:** [https://gaber111.github.io/Session-03/](https://gaber111.github.io/Session-03/)
+
 ## 📌 About the Project
 
 This project is part of my HTML learning journey. It focuses on practicing the basic HTML elements used to build and organize web pages.
